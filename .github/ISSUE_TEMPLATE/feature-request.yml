@@ -1,0 +1,36 @@
+name: "Feature request"
+description: "Suggest an improvement or describe where the game gets in your way."
+title: "[Suggestion] "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: "Search existing issues first. English, 中文 and 日本語 are welcome. Issues are public: do not attach saves, private logs, credentials, personal information, or explicit screenshots."
+  - type: input
+    id: area
+    attributes:
+      label: "Part of the game / 涉及功能"
+      description: "For example: combat, exploration, settings, character interactions, or the interface."
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What are you trying to do? / 你想解决什么问题？"
+      description: "Describe the situation and what feels slow, confusing, or missing."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "What change would help? / 建议怎么改？"
+      description: "Describe the outcome you would like. You do not need to design the implementation."
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: "Optional examples / 补充示例"
+      description: "A concrete example or workaround is helpful. Mark plot spoilers."
+    validations:
+      required: false

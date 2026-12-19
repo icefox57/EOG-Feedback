@@ -1,0 +1,58 @@
+name: "Bug report"
+description: "Report something that did not work as expected."
+title: "[Bug] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: "Search existing issues first. English, 中文 and 日本語 are welcome. Issues are public: do not attach saves, private logs, credentials, personal information, or explicit screenshots."
+  - type: input
+    id: build
+    attributes:
+      label: "Build version / 游戏版本"
+      description: "Copy the version or build date from the game. If you cannot find it, enter Unknown."
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: "Platform / 系统"
+      description: "Include your OS and, if relevant, whether you were using mouse, keyboard, or controller."
+      placeholder: "Windows 11, controller"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: "Location or feature / 位置或功能"
+      description: "Name the scene, quest, menu, or combat mode."
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce / 复现步骤"
+      description: "One step per line. Include what needs to be unlocked or done first."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected result / 预期结果"
+      description: "What should have happened?"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual result / 实际结果"
+      description: "What happened instead? Say whether it happens every time and whether it blocks progress."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Optional evidence / 补充说明"
+      description: "A short error message or non-explicit cropped screenshot is useful. Remove personal details. Use a spoiler warning for plot details."
+    validations:
+      required: false
