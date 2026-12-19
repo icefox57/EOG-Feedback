@@ -1,30 +1,80 @@
-# Echoes of Greed: Chaos Void — Player Hub
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**The Godot rebuild is in development.** This is the official place to find game updates, report bugs, and suggest improvements. The game source and builds are not hosted here.
+# Echoes of Greed: Chaos Void
 
-[**Report a bug**](https://github.com/icefox57/EOG-Feedback/issues/new?template=bug-report.yml) · [**Suggest an improvement**](https://github.com/icefox57/EOG-Feedback/issues/new?template=feature-request.yml) · [**Browse existing reports**](https://github.com/icefox57/EOG-Feedback/issues)
+[**Support EOG on Patreon**](https://www.patreon.com/icefox57) · [Follow @icefox_lab on X](https://x.com/icefox_lab) · [Game page on itch.io](https://icefoxlab.itch.io/echoes-of-greed)
 
-## Game and updates
+[![Official Godot title screen: the Echoes of Greed logo, a balcony at dusk, and the black hole over the city](media/title-en.webp)](https://www.patreon.com/icefox57/posts/eog-milestone-ai-178721006)
 
-| Looking for… | Where to go |
+**Make a life in a city that grew around a black hole.** Follow character stories, walk its streets, and decide what you’re willing to risk on the other side. A story-driven visual novel and pixel-art RPG by Icefox Lab.
+
+[Watch the full milestone on Patreon](https://www.patreon.com/icefox57/posts/eog-milestone-ai-178721006) · [Feedback guide](#reporting-guide)
+
+> **In development · 18+** No public Godot build is available yet. Watch itch.io for release announcements. Saves from the old Ren’Py prototype will not carry over.
+
+## Meet the cast in motion
+
+![Ten Live2D characters shown in a continuous pan, breathing, blinking, and moving in their own outfits](media/live2d-cast.webp)
+
+The main cast has animated Live2D portraits across supported outfits. Watch their expressions, breathing, and hair move instead of switching between static portraits.
+
+[Watch the cast reel in full resolution (MP4)](https://raw.githubusercontent.com/icefox57/EOG-Feedback/main/media/live2d-cast.mp4)
+
+## Talk in character, on your own hardware
+
+![Liana replies in English in an actual Heart-to-Heart conversation](media/local-ai-conversation.gif)
+
+Liana and Celia can respond in character in **Heart-to-Heart**, with conversation memory kept with the save. Connect a compatible model on your PC or over your local network. Their expressions and supported outfits can change in response. English, Chinese, and Japanese are supported.
+
+## Take a walk through the city
+
+[![The Commercial District held in two hands against a black hole, from the in-engine miniature tour](media/world-tour.webp)](https://www.patreon.com/icefox57/posts/eog-milestone-ai-178721006)
+
+Walk from beneath the viaduct to the Commercial District storefronts. Explore the villa, hospital, school, and train station as 3D spaces populated by pixel characters.
+
+[Watch the full 3D world tour on Patreon](https://www.patreon.com/icefox57/posts/eog-milestone-ai-178721006)
+
+## Echo Clash: three beats, one hand
+
+![Current Echo Clash footage showing the three-beat sequence, an interrupt, and a separately resolved technique](media/echo-clash.gif)
+
+Build a poker-style combination, then decide **when** to play each card. The right beat can interrupt an enemy charge; a bound technique can follow the last beat.
+
+[Watch the complete exchange (MP4)](https://raw.githubusercontent.com/icefox57/EOG-Feedback/main/media/echo-clash.mp4) · [Read the milestone devlog](https://icefoxlab.itch.io/echoes-of-greed/devlog/1880543/eog-milestone-live2d-characters-local-ai-and-a-new-combat-system)
+
+<a name="reporting-guide"></a>
+
+## Report a bug or suggest a change
+
+[**Report a bug**](https://github.com/icefox57/EOG-Feedback/issues/new?template=bug-report.yml) · [**Suggest an improvement**](https://github.com/icefox57/EOG-Feedback/issues/new?template=feature-request.yml) · [Search existing issues](https://github.com/icefox57/EOG-Feedback/issues)
+
+Search first. If it’s the same problem, add your build and new details to the existing report. Use **one issue per problem or suggestion**, and keep the form’s title prefix and field headings as generated. Write the title and answers in English, 中文, or 日本語. Don’t move essential details into screenshots only.
+
+### Bug report
+
+Title format: **`[Bug] [Area] short symptom`**. Example: **`[Bug] [Villa] Chair interaction stops after standing up`**. Enter the area and symptom after the form inserts `[Bug]`.
+
+| Form field | What to write |
 | --- | --- |
-| Game page, screenshots, and release information | [Echoes of Greed on itch.io](https://icefoxlab.itch.io/echoes-of-greed) |
-| The latest major development update | [Live2D, local AI, 3D exploration, and rebuilt combat](https://icefoxlab.itch.io/echoes-of-greed/devlog/1880543/eog-milestone-live2d-characters-local-ai-and-a-new-combat-system) |
-| Earlier updates | [Development log archive](https://icefoxlab.itch.io/echoes-of-greed/devlog) |
-| Full videos, longer updates, and membership | [Icefox Lab on Patreon](https://www.patreon.com/icefox57) · [Watch the milestone videos](https://www.patreon.com/icefox57/posts/eog-milestone-ai-178721006) |
-| Short clips and announcements | [@icefox_lab on X](https://x.com/icefox_lab) |
+| Build version **(required)** | In-game version or build date. Use `Unknown` only if you cannot find either. |
+| Platform **(required)** | OS and, if relevant, the control device. Example: `Windows 11, Xbox controller`. |
+| Location or feature | Scene, menu, quest, or system. Example: `Villa → protagonist’s bedroom`. |
+| Steps to reproduce **(required)** | Number the shortest sequence. Include prerequisites. Example: `1. Sit at the desk. 2. Stand up. 3. Try sitting again.` |
+| Expected result **(required)** | Example: `The Sit prompt reappears.` |
+| Actual result **(required)** | Example: `No prompt (3/3 attempts). Leaving the room restores it.` Include a crash, lost progress, or a blocked quest here. |
+| Optional evidence | Exact error text or a cropped, non-explicit image. Mark story spoilers. |
 
-There is no public Godot download at the moment. When a public build is ready, check the itch.io game page for the download. Saves from the old Ren’Py prototype will not carry over.
+### Feature request
 
-## Before posting
+Title format: **`[Suggestion] [Area] desired change`**. Example: **`[Suggestion] [Settings] Remember the last text speed`**. Enter the area and change after the form inserts `[Suggestion]`.
 
-- Search existing issues first. If someone has reported the same problem, add your build version or new reproduction details to that issue.
-- One bug or suggestion per issue. English, 中文 and 日本語 are welcome.
-- Issues are public. Do not post save files, private logs, credentials, personal information, or explicit screenshots. A short written description or a cropped, non-explicit screenshot is enough to start.
-- An open suggestion is not a release promise. For confirmed fixes, look for the build or release note before retesting.
+| Form field | What to write |
+| --- | --- |
+| Part of the game **(required)** | Example: `Visual Novel → Settings`. |
+| What are you trying to do? **(required)** | Example: `I want to read at the same pace after restarting; I have to set the speed again.` |
+| What change would help? **(required)** | Example: `Remember my last text speed between launches.` Describe the result, not how to code it. |
+| Optional examples | When it matters, how often you need it, or your current workaround. |
 
-## 中文 · 日本語
+**Issues are public.** Don’t post saves, unredacted logs, credentials, personal information, or explicit screenshots. A submitted suggestion is not a commitment to ship it.
 
-**中文：** 这里专收 EOG 反馈，不提供源码或游戏安装包。[游戏主页](https://icefoxlab.itch.io/echoes-of-greed) · [报告 Bug](https://github.com/icefox57/EOG-Feedback/issues/new?template=bug-report.yml) · [提出建议](https://github.com/icefox57/EOG-Feedback/issues/new?template=feature-request.yml)。新版本的公开下载请以 itch.io 为准。
-
-**日本語：** EOG の不具合報告・改善提案を受け付けています。[ゲームページ](https://icefoxlab.itch.io/echoes-of-greed) · [不具合報告](https://github.com/icefox57/EOG-Feedback/issues/new?template=bug-report.yml) · [改善提案](https://github.com/icefox57/EOG-Feedback/issues/new?template=feature-request.yml)。公開ビルドの案内は itch.io をご確認ください。
+[**Support EOG on Patreon**](https://www.patreon.com/icefox57) · [Follow @icefox_lab on X](https://x.com/icefox_lab) · [Game page on itch.io](https://icefoxlab.itch.io/echoes-of-greed) · [Devlogs](https://icefoxlab.itch.io/echoes-of-greed/devlog)

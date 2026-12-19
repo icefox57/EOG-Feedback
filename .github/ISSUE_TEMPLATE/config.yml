@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
+  - name: "Patreon updates and membership"
+    url: "https://www.patreon.com/icefox57"
+    about: "Support development and watch our full milestone videos."
+  - name: "Follow Icefox Lab on X"
+    url: "https://x.com/icefox_lab"
+    about: "Short clips and development announcements."
   - name: "Game page and release information"
     url: "https://icefoxlab.itch.io/echoes-of-greed"
     about: "Screenshots, devlogs, and public downloads when a build is released."
-  - name: "Patreon updates and membership"
-    url: "https://www.patreon.com/icefox57"
-    about: "Longer development updates, videos, and membership."

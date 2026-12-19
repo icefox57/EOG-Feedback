@@ -5,7 +5,7 @@ labels: ["enhancement", "needs-triage"]
 body:
   - type: markdown
     attributes:
-      value: "Search existing issues first. English, 中文 and 日本語 are welcome. Issues are public: do not attach saves, private logs, credentials, personal information, or explicit screenshots."
+      value: "Search existing issues first. English, 中文 and 日本語 are welcome. Issues are public: do not attach saves, private logs, credentials, personal information, or explicit screenshots.\n中文：先搜索已有问题，每条只写一件事，保留表单标题前缀与字段标题；不要上传存档、私人信息或露骨截图。\n日本語：既存の Issue を検索し、1件ずつ投稿してください。項目名とタイトルの接頭辞は変更せず、セーブデータや個人情報、露骨な画像は添付しないでください。"
   - type: input
     id: area
     attributes:
