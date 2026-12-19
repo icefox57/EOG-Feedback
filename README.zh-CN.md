@@ -1,4 +1,4 @@
-[English](README.md) · **简体中文** · [日本語](README.ja.md)
+[English](https://github.com/icefox57/EOG-Feedback) · **简体中文** · [日本語](README.ja.md)
 
 # Echoes of Greed: Chaos Void
 
@@ -18,7 +18,7 @@
 
 目前的主要角色在已支持的服装下都有 Live2D 立绘。换装之外，还能看到呼吸、眨眼、发丝摆动和表情变化。
 
-[观看角色合集原画质视频（MP4）](https://raw.githubusercontent.com/icefox57/EOG-Feedback/main/media/live2d-cast.mp4)
+[下载角色合集原画质视频（MP4）](https://raw.githubusercontent.com/icefox57/EOG-Feedback/main/media/live2d-cast.mp4)
 
 ## 畅聊：在自己的电脑上和角色对话
 
@@ -40,7 +40,7 @@
 
 凑出牌型只是第一步，还要决定**哪一拍出哪张牌**。出手时机对了就能打断蓄力，第三拍之后还有机会触发绑定招式。
 
-[观看一整轮实战（MP4）](https://raw.githubusercontent.com/icefox57/EOG-Feedback/main/media/echo-clash.mp4) · [阅读里程碑开发日志](https://icefoxlab.itch.io/echoes-of-greed/devlog/1880543/eog-milestone-live2d-characters-local-ai-and-a-new-combat-system)
+[下载完整实战视频（MP4）](https://raw.githubusercontent.com/icefox57/EOG-Feedback/main/media/echo-clash.mp4) · [阅读里程碑开发日志](https://icefoxlab.itch.io/echoes-of-greed/devlog/1880543/eog-milestone-live2d-characters-local-ai-and-a-new-combat-system)
 
 <a name="reporting-guide"></a>
 

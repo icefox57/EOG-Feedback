@@ -1,4 +1,4 @@
-[English](README.md) · [简体中文](README.zh-CN.md) · **日本語**
+[English](https://github.com/icefox57/EOG-Feedback) · [简体中文](README.zh-CN.md) · **日本語**
 
 # Echoes of Greed: Chaos Void
 
@@ -18,7 +18,7 @@
 
 主要キャラクターの対応衣装に Live2D の立ち絵を用意しました。衣装の違いだけでなく、表情や髪の揺れ、待機中の動きも見られます。
 
-[キャラクター紹介映像をフル解像度で見る（MP4）](https://raw.githubusercontent.com/icefox57/EOG-Feedback/main/media/live2d-cast.mp4)
+[キャラクター紹介映像をダウンロード（MP4）](https://raw.githubusercontent.com/icefox57/EOG-Feedback/main/media/live2d-cast.mp4)
 
 ## 自分の PC で動かす、キャラクターとの会話
 
@@ -40,7 +40,7 @@
 
 役を作るだけでなく、**どのタイミングでどのカードを出すか**が勝負です。敵の溜めを中断できることもあれば、三手目の後にセットした技が発動することもあります。
 
-[一連の攻防を見る（MP4）](https://raw.githubusercontent.com/icefox57/EOG-Feedback/main/media/echo-clash.mp4) · [大規模アップデートの開発ログ](https://icefoxlab.itch.io/echoes-of-greed/devlog/1880543/eog-milestone-live2d-characters-local-ai-and-a-new-combat-system)
+[一連の攻防をダウンロード（MP4）](https://raw.githubusercontent.com/icefox57/EOG-Feedback/main/media/echo-clash.mp4) · [大規模アップデートの開発ログ](https://icefoxlab.itch.io/echoes-of-greed/devlog/1880543/eog-milestone-live2d-characters-local-ai-and-a-new-combat-system)
 
 <a name="reporting-guide"></a>
 

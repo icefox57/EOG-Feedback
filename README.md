@@ -18,7 +18,7 @@
 
 The main cast has animated Live2D portraits across supported outfits. Watch their expressions, breathing, and hair move instead of switching between static portraits.
 
-[Watch the cast reel in full resolution (MP4)](https://raw.githubusercontent.com/icefox57/EOG-Feedback/main/media/live2d-cast.mp4)
+[Download the full-resolution cast reel (MP4)](https://raw.githubusercontent.com/icefox57/EOG-Feedback/main/media/live2d-cast.mp4)
 
 ## Talk in character, on your own hardware
 
@@ -40,7 +40,7 @@ Walk from beneath the viaduct to the Commercial District storefronts. Explore th
 
 Build a poker-style combination, then decide **when** to play each card. The right beat can interrupt an enemy charge; a bound technique can follow the last beat.
 
-[Watch the complete exchange (MP4)](https://raw.githubusercontent.com/icefox57/EOG-Feedback/main/media/echo-clash.mp4) · [Read the milestone devlog](https://icefoxlab.itch.io/echoes-of-greed/devlog/1880543/eog-milestone-live2d-characters-local-ai-and-a-new-combat-system)
+[Download the complete exchange (MP4)](https://raw.githubusercontent.com/icefox57/EOG-Feedback/main/media/echo-clash.mp4) · [Read the milestone devlog](https://icefoxlab.itch.io/echoes-of-greed/devlog/1880543/eog-milestone-live2d-characters-local-ai-and-a-new-combat-system)
 
 <a name="reporting-guide"></a>
 
